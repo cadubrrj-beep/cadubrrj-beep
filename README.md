@@ -4,7 +4,7 @@ Senior Product Designer in São Paulo, Brazil. I have worked on digital products
 
 I also design, build and publish my own iOS apps, with Claude Code and Codex as programming partners.
 
-**[Portfolio](https://caduoliveira.net/en/index.html)** · **[App Store](https://apps.apple.com/us/developer/carlos-eduardo-alves-oliveira/id6808338488)** · **[Rebel Coyote](https://rebelcoyote.com/en/index.html)** · **[LinkedIn](https://www.linkedin.com/in/caduoliveirarj/)** · **[Email](mailto:cadubrrj@gmail.com)**
+**[Portfolio](https://caduoliveira.net/en/index.html)** · **[App Store](https://apps.apple.com/us/developer/carlos-eduardo-alves-oliveira/id6808338488)** · **[Rebel Coyote](https://rebelcoyote.com/en/index.html)** · **[LinkedIn](https://www.linkedin.com/in/caduoliveirarj/)**
 
 ## Live on the App Store
 
