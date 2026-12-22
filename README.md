@@ -17,11 +17,3 @@ I also design, build and publish my own iOS apps, with Claude Code and Codex as 
 | [HeadPop](https://apps.apple.com/app/id6843591818) | Two-player party game that uses the front camera |
 | [Protect the Flock](https://apps.apple.com/app/id6848944855) | Casual action game: guard the herd from wolves |
 | [K-Pop Fans](https://apps.apple.com/app/id6842567888) | K-pop quiz with a fan ranking, in Portuguese |
-
-## How I work
-
-1. **I define the problem.** Positioning, rules and flows come first, sketched on paper or designed in Penpot and Figma.
-2. **I build with Claude Code and Codex.** Mostly SwiftUI, with SpriteKit for 2D and SceneKit for 3D.
-3. **I test on a real iPhone and decide what stays.** Each project keeps a written record of its versions, bugs and decisions.
-
-The source code of my apps is private, so that work shows up in the contribution graph below, not in the repository list. The public repositories are mostly coursework from my Systems Analysis and Development degree.
